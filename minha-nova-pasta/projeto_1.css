@@ -1,0 +1,110 @@
+/*Css Reset*/
+/*reseta todo o css da página*/
+/*"*" é um seletor universal que aplica estilos a todos os elementos HTML*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+header {
+    padding: 20px;
+    background: linear-gradient(180deg, #1693a5,);
+    color: #fafafa;
+    text-align: center;
+}
+
+hr {
+    border: 2px solid #fafafa;
+    height: 2px;
+    text-align: center;
+    background: #fafafa;
+    margin: 10px 0;
+}
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background: linear-gradient(180deg, #1693a5,#002b31);
+    padding: 1px;
+    color: #000000;
+    
+}
+
+section {
+    max-width: 600px;    /* Define o tamanho máximo da caixa */
+    margin-left: auto;   /* Centraliza à esquerda */
+    margin-right: auto;  /* Centraliza à direita */
+    background-color: #ffffff;
+    text-align: center;
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+ul {
+    
+    background-color: #f0f0d8;
+    padding: 10px;
+    border-radius: 5px;
+    list-style-type: square;
+    margin-bottom: 10px;
+    font-size: 16px;
+    line-height: 1.5;
+    
+
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #f0f0d8;
+    text-align: center;
+    margin: -10px;
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+form-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+button {
+    background-color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+/*Rodapé*/
+footer {
+    max-width: 600px;
+    margin: 40px auto;
+    background-color: #f3f0d5;
+    padding: 30px;
+    border-radius: 10px;
+    
+    /* O segredo do alinhamento está aqui: */
+    display: flex;
+    flex-direction: column; /* Coloca um item embaixo do outro */
+    align-items: center;    /* Centraliza tudo horizontalmente */
+    text-align: center;
+}
+
+/* Ajuste para os campos do formulário ficarem bonitos */
+footer form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+footer input, footer select, footer textarea {
+    width: 100%;
+    max-width: 400px; /* Impede que os campos fiquem largos demais */
+    margin-bottom: 15px;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
